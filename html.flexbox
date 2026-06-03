@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anthropic Clone</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f5f4ef;
+    font-family: Arial, Helvetica, sans-serif;
+    color:#111;
+}
+
+/* NAVBAR */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+}
+
+.logo{
+    font-size:42px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+.nav-links{
+    display:flex;
+    gap:45px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#111;
+    font-size:18px;
+}
+
+.btn{
+    background:#111;
+    color:white;
+    border:none;
+    padding:16px 28px;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+/* HERO SECTION */
+.hero{
+    min-height:80vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 80px;
+}
+
+.left{
+    flex:1;
+}
+
+.left h1{
+    font-size:88px;
+    line-height:0.95;
+    font-weight:900;
+    max-width:800px;
+}
+
+.left .underline{
+    text-decoration:underline;
+}
+
+.right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.right p{
+    font-size:34px;
+    line-height:1.4;
+    max-width:650px;
+    font-family: Georgia, serif;
+}
+
+/* RESPONSIVE */
+@media(max-width:1000px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding:60px 30px;
+        gap:50px;
+    }
+
+    .left h1{
+        font-size:55px;
+    }
+
+    .right p{
+        font-size:24px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">ANTHROPIC</div>
+
+    <ul class="nav-links">
+        <li><a href="#">Research</a></li>
+        <li><a href="#">Economic Futures</a></li>
+        <li><a href="#">Commitments</a></li>
+        <li><a href="#">Learn</a></li>
+        <li><a href="#">News</a></li>
+    </ul>
+
+    <button class="btn">Try Claude</button>
+</nav>
+
+<section class="hero">
+
+    <div class="left">
+        <h1>
+            AI <span class="underline">research</span> and
+            products that put
+            <span class="underline">safety</span> at the
+            frontier
+        </h1>
+    </div>
+
+    <div class="right">
+        <p>
+            AI will have a vast impact on the world.
+            Anthropic is a public benefit corporation
+            dedicated to securing its benefits and
+            mitigating its risks.
+        </p>
+    </div>
+
+</section>
+
+</body>
+</html>
