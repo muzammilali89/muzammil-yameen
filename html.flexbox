@@ -157,3 +157,76 @@ body{
 
 </body>
 </html>
+
+amazon code
+<!-- PRODUCTS -->
+​
+<section class="products">
+​
+    <div class="card">
+        <h2>Get your game on</h2>
+        <div class="image">Gaming Products</div>
+        <a href="#">Shop Now</a>
+    </div>
+​
+    <div class="card">
+        <h2>New Home Arrivals</h2>
+        <div class="image">Home Products</div>
+        <a href="#">See More</a>
+    </div>
+​
+    <div class="card">
+        <h2>Kitchen Appliances</h2>
+        <div class="image">Kitchen Items</div>
+        <a href="#">Explore</a>
+    </div>
+​
+    <div class="card">
+        <h2>Grilling Essentials</h2>
+        <div class="image">Outdoor Items</div>
+        <a href="#">Browse</a>
+    </div>
+​
+</section>
+​
+<footer>
+    © 2025 Amazon Clone | Built with HTML & CSS
+</footer>
+​
+</body>
+</html>
+<div class="card">
+    <h2>Get your game on</h2>
+​
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800"
+             alt="Gaming Setup">
+    </div>
+​
+    <a href="#">Shop Now</a>
+</div>
+    <div class="card">
+        <h2>Grilling Essentials</h2>
+        <div class="image">Outdoor Items</div>
+        <a href="#">Browse</a>
+    </div>
+​
+</section>
+​
+<footer>
+    © 2025 Amazon Clone | Built with HTML & CSS
+</footer>
+​
+</body>
+</html>
+<div class="card">
+    <h2>Get your game on</h2>
+​
+    <div class="image">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800"
+             alt="Gaming Setup">
+    </div>
+​
+    <a href="#">Shop Now</a>
+    
+</div>
